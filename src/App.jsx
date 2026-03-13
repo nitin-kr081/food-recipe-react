@@ -196,7 +196,7 @@ function App() {
 
       )}
 
-      {/* MODAL */}
+      {/* MODAL PANEL */}
 
       {selectedRecipe && (
 
